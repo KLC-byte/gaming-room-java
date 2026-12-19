@@ -22,12 +22,13 @@ Java source files are located in 'src/com/gamingroom/'.
 
 ## Running the Project
 
-With a Java Development Kit (JDK) installed, open a terminal in the project's root directory and run the following commands:
+With a Java Development Kit (JDK) installed, open a terminal in the project's root directory
+and run the following commands:
 
-'''bash
+```bash
 javac -d bin src/com/gamingroom/*.java
 java -cp bin com.gamingroom.ProgramDriver
-'''
+```
 
 ## Skills Demonstrated
 
@@ -39,5 +40,5 @@ java -cp bin com.gamingroom.ProgramDriver
 
 ## Academic Content
 
-This project was completed s part of CS-230: Operating Platforms at Southern New Hampshire University using course-provided starter code.
+This project was completed  as part of CS-230: Operating Platforms at Southern New Hampshire University using course-provided starter code.
 
